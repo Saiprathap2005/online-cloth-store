@@ -1,0 +1,27 @@
+# Monorepo-wide ignores
+
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/dist-ssr/
+
+# Environment files (do NOT commit secrets)
+**/.env
+**/.env.local
+**/.env.*
+
+# Logs
+**/*.log
+logs
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
